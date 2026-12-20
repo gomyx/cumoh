@@ -57,6 +57,7 @@ Single file, standard library only. Works on Node 20 or newer.
 | `--limit N` | inspect at most N versions |
 | `-` | read from stdin |
 | `--format ndjson` | one JSON object per finding |
+| `--write` | save a corrected copy as <input>.fixed |
 
 ## Known gaps
 
